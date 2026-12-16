@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<style>
+  body { width: 220px; margin: 0; padding: 16px; background: #262421; color: #fff; font: 14px system-ui, sans-serif; }
+  h1 { margin: 0 0 14px; font-size: 15px; }
+  h1 span { background: #7c2929; border-radius: 3px; padding: 2px 4px; font-size: 12px; }
+  label { display: block; margin-bottom: 12px; }
+  input[type=text] { box-sizing: border-box; width: 100%; margin-top: 6px; padding: 8px; border: 1px solid #55524d; border-radius: 4px; background: #3c3a37; color: #fff; font: inherit; }
+  input[type=checkbox] { accent-color: #81b64c; }
+  button { width: 100%; margin-bottom: 12px; padding: 10px; border: 0; border-radius: 4px; background: #55524d; color: #fff; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+  button[aria-pressed=true] { background: #7c2929; }
+  p { margin: 0; color: #b5b3b0; font-size: 12px; }
+</style>
+<h1><span>FB</span> Final Boss Badge</h1>
+<label>Chess.com username
+  <input type="text" id="username" autocomplete="off" spellcheck="false">
+</label>
+<label><input type="checkbox" id="enabled"> Show badge</label>
+<button type="button" id="boost" aria-pressed="false">+3000 ratings: <span id="boost-state">Off</span></button>
+<p>Badge: Alt/Option+Shift+B<br>Ratings: Alt/Option+Shift+R</p>
+<script src="popup.js"></script>
+</html>
